@@ -37,7 +37,7 @@ const Hero = () => {
         variants={container}
         initial="hidden"
         animate="visible"
-        className="relative text-white max-w-[90%] md:max-w-lg pt-24 md:pt-0"
+        className="relative text-white max-w-[90%] md:max-w-lg pt-12 md:pt-0"
       >
 
         {/* Top small text */}
