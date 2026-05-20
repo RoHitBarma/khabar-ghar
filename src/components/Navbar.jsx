@@ -134,7 +134,7 @@ const Navbar = () => {
               href="https://maps.app.goo.gl/gHdA9JjRHwGDThzLA"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 w-full bg-yellow-500 text-white py-3 rounded-full shadow-lg hover:bg-yellow-600 transition"
+              className="block mt-5 w-full bg-yellow-500 text-white py-3 rounded-full shadow-lg hover:bg-yellow-600 transition"
             >
               Visit Our Shop
             </a>
