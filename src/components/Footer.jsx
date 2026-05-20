@@ -9,7 +9,7 @@ const Footer = () => {
         {/* Brand */}
         <div>
           <h2 className="text-2xl font-bold text-yellow-500 mb-4">
-            Khabar Ghar
+            Kaligodam Sweets
           </h2>
           <p className="text-sm leading-relaxed">
             Serving authentic Bengali sweets with love and tradition. 
@@ -35,15 +35,15 @@ const Footer = () => {
             Contact Us
           </h3>
           <p className="text-sm mb-2">📍 Rishra, Hooghly, West Bengal</p>
-          <p className="text-sm mb-2">📞 +91 9876543210</p>
-          <p className="text-sm">✉️ info@khabarghar.com</p>
+          <p className="text-sm mb-2">📞 +91 9830855551</p>
+          <p className="text-sm">✉️ info@kaligodamsweets.com</p>
         </div>
 
       </div>
 
       {/* Bottom Line */}
       <div className="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
-        © {new Date().getFullYear()} Khabar Ghar. All rights reserved.
+        © {new Date().getFullYear()} Kaligodam Sweets. All rights reserved.
       </div>
 
     </footer>

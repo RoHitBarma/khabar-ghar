@@ -29,6 +29,10 @@ const Navbar = () => {
 
   }, [lastScrollY]);
 
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
+
   return (
     <div
       className={`fixed top-4 left-1/2 -translate-x-1/2 w-[92%] md:w-[85%] z-50 transition-transform duration-500 ${
@@ -43,15 +47,15 @@ const Navbar = () => {
         {/* Logo */}
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 flex items-center justify-center border border-yellow-500 rounded-full text-yellow-600 font-bold">
-            KG
+            KS
           </div>
 
           <div>
             <h1 className="font-[Playfair_Display] text-lg font-semibold text-gray-800">
-              Khabar Ghar
+              Kaligodam Sweets
             </h1>
             <p className="text-xs text-gray-500 tracking-wide">
-              Sweets & Tradition
+              Authentic Bengali Taste
             </p>
           </div>
         </div>
@@ -59,7 +63,12 @@ const Navbar = () => {
         {/* Menu */}
         <ul className="hidden md:flex gap-10 text-gray-700 font-medium">
           <li className="relative group cursor-pointer">
-            <a href="#products">Sweets</a>
+            <a href="#products">Popular Sweets</a>
+            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-yellow-500 transition-all group-hover:w-full"></span>
+          </li>
+
+          <li className="relative group cursor-pointer">
+            <a href="#full-menu">Full Menu</a>
             <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-yellow-500 transition-all group-hover:w-full"></span>
           </li>
 
@@ -69,23 +78,21 @@ const Navbar = () => {
           </li>
 
           <li className="relative group cursor-pointer">
-            Our Story
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-yellow-500 transition-all group-hover:w-full"></span>
-          </li>
-
-          <li className="relative group cursor-pointer">
-            Visit Us
+            <a href="#contact">Contact</a>
             <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-yellow-500 transition-all group-hover:w-full"></span>
           </li>
         </ul>
 
         {/* CTA Button */}
         {/* Desktop CTA */}
-        <button 
+        <a
+          href="https://maps.app.goo.gl/gHdA9JjRHwGDThzLA"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden md:block bg-yellow-500 text-white px-5 py-2 text-sm rounded-full shadow-[0_6px_20px_rgba(234,179,8,0.4)] hover:bg-yellow-600 transition duration-300"
         >
           Visit Our Shop
-        </button>
+        </a>
 
         {/* Mobile Hamburger */}
         <button
@@ -109,17 +116,28 @@ const Navbar = () => {
           >
             
             <ul className="flex flex-col gap-4 text-gray-700 font-medium">
-              <li className="hover:text-yellow-600 transition duration-300"><a href="#products">Sweets</a></li>
-              <li className="hover:text-yellow-600 transition duration-300"><a href="#about">About</a></li>
-              <li className="hover:text-yellow-600 transition duration-300">Our Story</li>
-              <li className="hover:text-yellow-600 transition duration-300">Visit Us</li>
+              <li className="hover:text-yellow-600 transition duration-300">
+                <a href="#products" onClick={closeMenu}>Popular Sweets</a>
+              </li>
+              <li className="hover:text-yellow-600 transition duration-300">
+                <a href="#full-menu" onClick={closeMenu}>Full Menu</a>
+              </li>
+              <li className="hover:text-yellow-600 transition duration-300">
+                <a href="#about" onClick={closeMenu}>About</a>
+              </li>
+              <li className="hover:text-yellow-600 transition duration-300">
+                <a href="#contact" onClick={closeMenu}>Contact</a>
+              </li>
             </ul>
 
-            <button 
+            <a
+              href="https://maps.app.goo.gl/gHdA9JjRHwGDThzLA"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-5 w-full bg-yellow-500 text-white py-3 rounded-full shadow-lg hover:bg-yellow-600 transition"
             >
               Visit Our Shop
-            </button>
+            </a>
 
           </div>
         

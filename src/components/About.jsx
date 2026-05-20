@@ -18,9 +18,9 @@ const About = () => {
 
       {/* Description */}
       <p className="max-w-2xl mx-auto text-gray-700 mb-12 text-lg">
-        We have been serving authentic Bengali sweets for years, blending 
-        tradition with love. Every sweet is handcrafted using pure ingredients 
-        to bring you the true taste of Bengal.
+        Serving authentic Bengali sweets since 1928,
+        bringing traditional Bengali flavors and homemade taste
+        to every customer.
       </p>
 
       {/* Features */}
